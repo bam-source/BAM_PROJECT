@@ -18,12 +18,12 @@
       const el = document.getElementById(id);
       if (!el) return;
       let html = "";
-      for (let i = 0; i < 17; i++) {
+      for (let i = 0; i < 25; i++) {
         const char = chars[Math.floor(Math.random() * chars.length)];
         const color = colors[Math.floor(Math.random() * colors.length)];
         const size = 18 + Math.floor(Math.random() * 34);
         const top = Math.random() * 95;
-        const left = sideIndex === 0 ? Math.random() * 90 : 10 + Math.random() * 90;
+        const left = Math.random() * 90;
         const delay = (Math.random() * 8).toFixed(2);
         const duration = (8 + Math.random() * 6).toFixed(2);
         const opacity = (0.35 + Math.random() * 0.3).toFixed(2);

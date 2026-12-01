@@ -277,7 +277,7 @@
         const proxied = "https://images.weserv.nl/?url=" + encodeURIComponent(file.download_url) + "&w=440&h=380&fit=cover";
         return `
           <div class="testi-card" data-lightbox="${proxied}">
-            <img src="${proxied}" alt="Testimoni" loading="lazy" decoding="async">
+            <img src="${proxied}" alt="Testimoni" decoding="async">
             <div class="testi-overlay"></div>
             <div class="testi-info">
               <div class="testi-verified"><div class="testi-verified-dot"></div><span>Verified</span></div>

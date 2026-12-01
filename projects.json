@@ -18,16 +18,6 @@
     "description": "project mengubah text game menjadi bahasa indonesia"
   },
   {
-    "id": "linknetvoucher",
-    "name": "LINK.NET - VOUCHER",
-    "label": "Linknet Dashboard",
-    "path": "",
-    "url": "https://script.google.com/macros/s/AKfycbyUk3zmXJNnE_2DOxKbfYBtJo3fcYLUqAR6oAWfnzVVmXgwm8wXxeo8s5GUCyjhfOXM/exec",
-    "icon": "fa-flag",
-    "image": "/assets/linknetdashboard.jpg",
-    "description": "Dashboard Link.Net Official"
-  },
-  {
     "id": "template-hotspot-mikrotik",
     "name": "Project Template Hotspot Mikrotik",
     "label": "TEMPLATE HOTSPOT",
@@ -35,15 +25,5 @@
     "icon": "fa-wifi",
     "image": "/assets/loginpagemikrotik.jpg",
     "description": "login page Mikrotik dan template Hotspot."
-  },
-  {
-    "id": "freeslot1",
-    "name": "slot1",
-    "label": "PROJECT SLOT 1",
-    "path": "",
-    "url": "_blank",
-    "icon": "fa-users",
-    "image": "/assets/freeslot.jpg",
-    "description": "Free Slot Project !!!"
   }
 ]
