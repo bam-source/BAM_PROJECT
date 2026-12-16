@@ -6,13 +6,13 @@
 // ══════════════════════════════════════
 {
   // ── INFO DASAR ──
-  "id": "pubg-sw-pro",
+  "id": "pubg-software",
   "name": "PUBG: BATTLEGROUNDS",
   "subtitle": "",
-  "price": "Rp 150.000",
+  "price": "Rp 100.000",
   "tag": "PUBG (Software)",
-  "status": "active",
-  "labelTopLeft": "Pro",
+  "status": "COMINGSOON UPDATE!!",
+  "labelTopLeft": "SOFTWARE",
   "labelBottomRight": "HOLD & TOGGLE",
   "link": "",
   "linkText": "Klik Saya",
@@ -29,7 +29,7 @@
   "description": " ",
   "details": [
     "fitur recoil untuk mode ads dan hipfire",
-    "fitur otomatis, scan senjata preset, powerfull dan yg pasti aman",
+    "powerfull dan yg pasti aman",
     "support semua jenis mouse"
   ],
   "specs": ["STEAM VERSION"]
