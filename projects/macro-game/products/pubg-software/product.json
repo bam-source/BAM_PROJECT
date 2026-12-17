@@ -1,0 +1,37 @@
+{
+  "id": "pubg-software",
+  "name": "PUBG : BATTLEGROUNDS",
+  "subtitle": "Tersedia Mode Hold & Toggle",
+  "price": "Rp 150.000",
+  "tag": "Macro-Software",
+  "status": "active",
+  "labelTopLeft": "Versi Software",
+  "labelBottomRight": "Free Update Lifetime",
+  "link": "",
+  "linkText": "Klik Saya",
+  "image": "https://i.pinimg.com/1200x/e7/c0/09/e7c0098977711822d32d7b2fec333805.jpg",
+  "previews": [
+    {
+      "src": "yCeOoyfk2Rk",
+      "label": "Demo [Pro] Mode Hold"
+    },
+    {
+      "src": "KuPa3mpymDo",
+      "label": "Demo [Pro] Mode Toggle"
+    },
+    {
+      "type": "image",
+      "src": "",
+      "label": ""
+    }
+  ],
+  "description": " ",
+  "details": [
+    "fitur recoil untuk mode ads dan hipfire",
+    "custom pattern, sesuaikan kenyamanan kalian",
+    "support semua jenis mouse"
+  ],
+  "specs": [
+    "STEAM VERSION"
+  ]
+}
