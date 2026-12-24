@@ -1,0 +1,33 @@
+{
+  "📌_info": "==========================================",
+  "id": "delta-force-software",
+  "_panduan_posisi": "Pengaturan posisi card di grid: \"kolom\": N = taruh di kolom ke-N (1, 2, 3, dst). \"baris\": M = taruh di baris ke-M. Keduanya bebas diisi, tidak ada batasan jumlah kolom ke samping. Kalau field ini tidak ada, posisi otomatis (mengalir ke bawah lalu ke kolom berikutnya). Nama produk (name) bisa dipisah baris sendiri pakai \\n, contoh: \"HARVESTMOON\\nLOH\".",
+  "kolom": 2,
+  "name": "DELTA FORCE",
+  "subtitle": "",
+  "price": "Rp 150.000",
+  "status": "active",
+  "labelTopLeft": "Versi Software",
+  "labelBottomRight": "Lifetime",
+  "link": "",
+  "linkText": "Klik Saya",
+  "image": "./cover.jpg",
+  "previews": [
+    {
+      "type": "image",
+      "src": "-",
+      "label": "-"
+    }
+  ],
+  "description": "",
+  "details": [
+	"Tersedia Type HOLD & TOGGLE",
+	"Free Update",
+	"Portable Tidak Perlu Install",
+	"Support Untuk Semua Mouse",
+	"Aman Karna Tidak Memodifikasi File Game"
+  ],
+  "specs": [
+    "PC VERSION ( STEAM & GARENA )"
+  ]
+}

@@ -1,0 +1,18 @@
+[
+    {
+        "_catatan_kategori": "📌 Pengaturan Kategori Produk",
+        "id": "macro-game",
+        "name": "Macro Game",
+        "label": "MACRO GAME",
+        "icon": "fa-crosshairs",
+        "description": "fokus pada presisi dan kontrol."
+    },
+    {
+        "_catatan_kategori": "📌 Pengaturan Kategori Produk",
+        "id": "translation-game",
+        "name": "Translation Game",
+        "label": "TRANSLATION GAME",
+        "icon": "fa-cloud-download",
+        "description": "project mengubah text game menjadi bahasa indonesia"
+    }
+]

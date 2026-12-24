@@ -1,0 +1,8 @@
+{
+  "_petunjuk": "Urutan nama folder di array 'produk' = urutan tampil. Tambah/hapus sesuai kebutuhan. Nama folder harus sama dengan folder di dalam 'produk/'.",
+  "produk": [
+    "delta-force-software",
+    "pubg-software",
+    "pubg-hardware"
+  ]
+}

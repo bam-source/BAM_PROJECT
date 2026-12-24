@@ -1,0 +1,77 @@
+{
+  "📌_info": "==========================================",
+  "id": "mytimeatportia-subtitle",
+  "_panduan_posisi": "Pengaturan posisi card di grid: \"kolom\": N = taruh di kolom ke-N (1, 2, 3, dst). \"baris\": M = taruh di baris ke-M. Keduanya bebas diisi, tidak ada batasan jumlah kolom ke samping. Kalau field ini tidak ada, posisi otomatis (mengalir ke bawah lalu ke kolom berikutnya). Nama produk (name) bisa dipisah baris sendiri pakai \\n, contoh: \"HARVESTMOON\\nLOH\".",
+  "kolom": 2,
+  "baris": 2,
+  "name": "My Time At Portia",
+  "subtitle": "",
+  "price": "Rp 25.000",
+  "status": "active",
+  "labelTopLeft": "MOD SUB INDONESIA",
+  "labelBottomRight": "Versi Original",
+  "link": "",
+  "linkText": "Klik Saya",
+  "image": "./cover.jpg",
+  "previews": [
+    {
+      "type": "image",
+      "src": "./cover.jpg",
+      "label": "Cover"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_1.png",
+      "label": "Preview 1"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_2.png",
+      "label": "Preview 2"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_3.png",
+      "label": "Preview 3"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_4.png",
+      "label": "Preview 4"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_5.png",
+      "label": "Preview 5"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_6.png",
+      "label": "Preview 6"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_7.png",
+      "label": "Preview 7"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_8.png",
+      "label": "Preview 8"
+    },
+    {
+      "type": "image",
+      "src": "./myptr_9.png",
+      "label": "Preview 9"
+    }
+  ],
+  "description": "",
+  "details": [
+    "hanya text yg berbahasa indonesia",
+    "dikirim hanya file mod bahasa indonesia saja",
+    "sudah 100% text bahasa indonesia"
+  ],
+  "specs": [
+    "Tested Versi Original Steam"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "📌_info": "==========================================",
+  "id": "watch-dogs-subtitle",
+  "_panduan_posisi": "Pengaturan posisi card di grid: \"kolom\": N = taruh di kolom ke-N (1, 2, 3, dst). \"baris\": M = taruh di baris ke-M. Keduanya bebas diisi, tidak ada batasan jumlah kolom ke samping. Kalau field ini tidak ada, posisi otomatis (mengalir ke bawah lalu ke kolom berikutnya). Nama produk (name) bisa dipisah baris sendiri pakai \\n, contoh: \"HARVESTMOON\\nLOH\".",
+  "kolom": 3,
+  "name": "Watch Dogs",
+  "subtitle": "",
+  "price": "Rp 50.000",
+  "status": "active",
+  "labelTopLeft": "MOD SUB INDONESIA",
+  "labelBottomRight": "Versi Crack",
+  "link": "",
+  "linkText": "Klik Saya",
+  "image": "./cover.jpg",
+  "previews": [
+    {
+      "src": "https://www.tiktok.com/@project_bam/video/7647554649406311700?is_from_webapp=1&sender_device=pc&web_id=7533798724528473617",
+      "label": "Watch Dogs [P1]"
+    },
+    {
+      "src": "https://www.tiktok.com/@project_bam/video/7647970894211566868?is_from_webapp=1&sender_device=pc&web_id=7533798724528473617",
+      "label": "Watch Dogs [P2]"
+    }
+  ],
+  "description": "",
+  "details": [
+    "hanya text yg berbahasa indonesia",
+    "dikirim hanya file mod bahasa indonesia saja",
+    "sudah 100% text bahasa indonesia"
+  ],
+  "specs": [
+    "Tested Versi Crack"
+  ]
+}

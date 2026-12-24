@@ -1,0 +1,52 @@
+{
+  "📌_info": "==========================================",
+  "id": "Harvestmoon-LOH-subtitle",
+  "_panduan_posisi": "Pengaturan posisi card di grid: \"kolom\": N = taruh di kolom ke-N (1, 2, 3, dst). \"baris\": M = taruh di baris ke-M. Keduanya bebas diisi, tidak ada batasan jumlah kolom ke samping. Kalau field ini tidak ada, posisi otomatis (mengalir ke bawah lalu ke kolom berikutnya). Nama produk (name) bisa dipisah baris sendiri pakai \\n, contoh: \"HARVESTMOON\\nLOH\".",
+  "kolom": 3,
+  "baris": 2,
+  "name": "HARVESTMOON \n 'Light Of Hope' ",
+  "subtitle": "",
+  "price": "Rp 25.000",
+  "status": "active",
+  "labelTopLeft": "MOD SUB INDONESIA",
+  "labelBottomRight": "Versi Original",
+  "link": "",
+  "linkText": "Klik Saya",
+  "image": "./cover.jpg",
+  "previews": [
+    {
+      "type": "image",
+      "src": "./cover.jpg",
+      "label": "Cover"
+    },
+    {
+      "type": "image",
+      "src": "./1.jpg",
+      "label": "Preview 1"
+    },
+    {
+      "type": "image",
+      "src": "./2.jpg",
+      "label": "Preview 2"
+    },
+    {
+      "type": "image",
+      "src": "./3.jpg",
+      "label": "Preview 3"
+    },
+    {
+      "type": "image",
+      "src": "./4.jpg",
+      "label": "Preview 4"
+    }
+  ],
+  "description": "",
+  "details": [
+    "hanya text yg berbahasa indonesia",
+    "dikirim hanya file mod bahasa indonesia saja",
+    "sudah 100% text bahasa indonesia"
+  ],
+  "specs": [
+    "Tested Versi Original Steam"
+  ]
+}

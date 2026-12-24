@@ -1,0 +1,11 @@
+{
+  "_petunjuk": "Urutan nama folder di array 'produk' = urutan tampil. Tambah/hapus sesuai kebutuhan. Nama folder harus sama dengan folder di dalam 'produk/'.",
+  "produk": [
+    "sos-gb-subtitle",
+    "watch-dogs-subtitle",
+    "mytimeatportia-subtitle",
+    "cities-skylines-subtitle",
+    "it-takes-two-subtitle",
+    "Harvestmoon-LOH-subtitle"
+  ]
+}

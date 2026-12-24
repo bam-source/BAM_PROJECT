@@ -1,0 +1,35 @@
+{
+  "📌_info": "==========================================",
+  "id": "cities-skylines-subtitle",
+  "_panduan_posisi": "Pengaturan posisi card di grid: \"kolom\": N = taruh di kolom ke-N (1, 2, 3, dst). \"baris\": M = taruh di baris ke-M. Keduanya bebas diisi, tidak ada batasan jumlah kolom ke samping. Kalau field ini tidak ada, posisi otomatis (mengalir ke bawah lalu ke kolom berikutnya). Nama produk (name) bisa dipisah baris sendiri pakai \\n, contoh: \"HARVESTMOON\\nLOH\".",
+  "kolom": 1,
+  "baris": 2,
+  "name": "Cities Skylines",
+  "subtitle": "",
+  "price": "Rp 25.000",
+  "status": "active",
+  "labelTopLeft": "MOD SUB INDONESIA",
+  "labelBottomRight": "Versi Crack",
+  "link": "",
+  "linkText": "Klik Saya",
+  "image": "./cover.jpg",
+  "previews": [
+    {
+      "src": "https://www.tiktok.com/@project_bam/video/7648041832391150868?is_from_webapp=1&sender_device=pc&web_id=7533798724528473617",
+      "label": "Cities Skylines [P1]"
+    },
+    {
+      "src": "https://www.tiktok.com/@project_bam/video/7648378269087173909?is_from_webapp=1&sender_device=pc&web_id=7533798724528473617",
+      "label": "Cities Skylines [P2]"
+    }
+  ],
+  "description": "",
+  "details": [
+    "hanya text yg berbahasa indonesia",
+    "dikirim hanya file mod bahasa indonesia saja",
+    "sudah 100% text bahasa indonesia"
+  ],
+  "specs": [
+    "Tested Versi Crack"
+  ]
+}
