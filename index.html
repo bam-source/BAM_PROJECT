@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAM DIGITAL</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,400;0,700;0,900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=38">
+</head>
+<body>
+    <!-- Navbar dihapus atas permintaan user -->
+
+    <main class="page">
+        <section class="home-hero">
+            <div class="hero-deco hero-deco-left" id="hero-deco-left"></div>
+            <div class="hero-deco hero-deco-right" id="hero-deco-right"></div>
+            <div class="hero-split">
+                <div class="hero-content">
+                    <span class="hero-eyebrow"><i class="fa-solid fa-bolt"></i> Digital Store Indonesia</span>
+                    <h1>BAM <span>DIGITAL</span></h1>
+                    <div class="home-actions">
+                        <a class="btn-primary" href="#produk"><i class="fa-solid fa-box-open"></i> Lihat Produk</a>
+                    </div>
+                    <div class="hero-stats-home">
+                        <div class="hero-stat-home"><b id="stat-categories">3</b><span>Kategori</span></div>
+                        <div class="hero-stat-home"><b id="stat-products">10+</b><span>Produk</span></div>
+                        <div class="hero-stat-home"><b>24/7</b><span>Support</span></div>
+                    </div>
+                </div>
+                <aside class="hero-updates" aria-label="Informasi update">
+                    <div class="updates-head"><i class="fa-solid fa-bullhorn"></i> Informasi Update</div>
+                    <div class="updates-list" id="updates-list"></div>
+                </aside>
+            </div>
+        </section>
+
+        
+        <section id="produk" class="section">
+            <div class="section-header" style="text-align:center;flex-direction:column;align-items:center;">
+                <div>
+                    <span class="section-tag">Katalog</span>
+                </div>
+            </div>
+            <div id="product-groups" class="home-groups"></div>
+        </section>
+
+        <section class="section cta-section">
+            <div class="cta-card">
+                <h2 class="cta-title">Mau Order atau Ada Pertanyaan?</h2>
+                <p class="cta-desc">Tim kami siap membantu 24/7. Hubungi kami via WhatsApp atau social media resmi.</p>
+                <div class="cta-actions">
+                    <a class="btn btn-whatsapp" id="cta-whatsapp" href="#" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <div class="cta-socials" id="cta-socials"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimoni" class="section testi-combo">
+            <div class="testimonial-head">
+                <div>
+                    <div class="verified-pill"><i class="fa-solid fa-star"></i> Verified Buyers</div>
+                    <h2 class="testimonial-title">Bukti Transaksi & <span class="text-red">Testimoni</span></h2>
+                    <p class="testimonial-sub">Screenshot langsung dari pembeli nyata kami</p>
+                </div>
+                <button class="testimonial-more" type="button" data-social="discord">
+                    <i class="fa-brands fa-discord"></i> Lihat Lebih Banyak
+                </button>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-num">500+</div><div class="stat-label">Total Pembeli</div></div>
+                <div class="stat-card"><div class="stat-num">4.9★</div><div class="stat-label">Rating</div></div>
+                <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">Respon Cepat</div></div>
+            </div>
+            <div id="testi-scroll-container" class="testi-scroll"></div>
+        </section>
+    </main>
+
+    <footer>BAM DIGITAL</footer>
+    <div id="global-modals"></div>
+
+    <script src="js/site-config.js?v=9"></script>
+    <script src="js/common.js?v=7"></script>
+    <script src="js/product-modal.js?v=9"></script>
+    <script src="js/home.js?v=10"></script>
+</body>
+</html>
